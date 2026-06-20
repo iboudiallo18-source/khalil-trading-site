@@ -1,0 +1,42 @@
+# ── Système / OS ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Éditeurs / IDE ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swp~
+
+# ── Fichiers de travail / brouillons ───────────────────────
+*.bak
+*.tmp
+*.orig
+drafts/
+scratch/
+
+# ── Captures d'écran et fichiers de test générés localement ─
+*.png
+*.jpg
+*.jpeg
+screenshot*.png
+shot*.py
+
+# ── Variables d'environnement / secrets (sécurité) ──────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ── Dépendances (si ajoutées plus tard) ─────────────────────
+node_modules/
+package-lock.json
+
+# ── Dossiers de build Netlify/Vercel ─────────────────────────
+.netlify/
+.vercel/
+dist/
+build/
